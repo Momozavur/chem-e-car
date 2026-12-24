@@ -29,7 +29,3 @@ CAD design primarily by Gusty Jothaprasert.
 This project is licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
 
 The Arduino sketch uses the [MIT License](firmware/LICENSE).
-
----
-
-*2026*
