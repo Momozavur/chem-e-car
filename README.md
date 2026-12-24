@@ -22,7 +22,7 @@ Videos (in Bulgarian): [Video 1](https://www.instagram.com/reel/DbQCUUDxF5m) · 
 
 ## Credits
 
-CAD design primarily by Gusty Jothaprasert.
+Built with the [Yale Chem-E-Car](https://www.instagram.com/yalechemecar/) team. CAD design primarily by Gusty Jothaprasert.
 
 ## License
 
