@@ -22,7 +22,7 @@ Videos (in Bulgarian): [Video 1](https://www.instagram.com/reel/DbQCUUDxF5m) · 
 
 ## Credits
 
-Most of the CAD was done by Gusty Jothaprasert.
+CAD design primarily by Gusty Jothaprasert.
 
 ## License
 
