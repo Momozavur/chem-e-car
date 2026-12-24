@@ -1,7 +1,5 @@
 # Chem-E-Car
 
-*2026*
-
 <img src="images/car.webp" alt="Chem-E-Car competition vehicle" width="520" />
 
 Built for the Chem-E-Car competition, where a small car powered by a chemical reaction must stop at a target distance, this controller uses a color sensor to detect the stopping reaction. After the start switch is pressed, the LED strip pulses green for three seconds. The Arduino then switches on the motor and watches the red, green and blue readings. Two consecutive readings below the thresholds trigger a stop.
@@ -31,3 +29,7 @@ CAD design primarily by Gusty Jothaprasert.
 This project is licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
 
 The Arduino sketch uses the [MIT License](firmware/LICENSE).
+
+---
+
+*2026*
