@@ -20,6 +20,10 @@ Videos (in Bulgarian): [Video 1](https://www.instagram.com/reel/DbQCUUDxF5m) · 
 
 <img src="cad/render-cad.webp" alt="Vehicle assembly" width="520" />
 
+## Credits
+
+Most of the CAD was done by Gusty Jothaprasert.
+
 ## License
 
 This project is licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
